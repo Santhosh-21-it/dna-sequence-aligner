@@ -1,0 +1,25 @@
+===== DNA Sequence Alignment & Mutation Detector =====
+
+Sequence 1 length: 24
+Sequence 2 length: 24
+
+--- Longest Common Conserved Motif ---
+Motif  : TTAGCCATG
+Length : 9
+Found at position 10 in Seq1 and position 11 in Seq2
+
+--- Global Alignment (Match=+1, Mismatch=-1, Gap=-2) ---
+Seq1: ATGCGTACG-TTAGCCATGGCATTC
+      ||||| ||| |||||||| ||||||
+Seq2: ATGCGAACGTTTAGCCAT-GCATTC
+
+Alignment Score: 17
+
+--- Mutations Detected ---
+1. Substitution at position 6: T -> A
+2. Insertion in Seq2 at position 10 (after Seq1 position 9): T
+3. Deletion of Seq1 position 18: G
+
+Summary: 1 substitution(s), 1 insertion(s), 1 deletion(s)
+Similarity: 88.00%
+======================================================
